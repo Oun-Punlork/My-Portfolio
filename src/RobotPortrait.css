@@ -1,0 +1,7 @@
+.portrait-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 22px;
+  object-fit: cover;
+}
