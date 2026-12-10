@@ -8,6 +8,7 @@ import {
   ACHIEVEMENTS,
   EDUCATION,
   TRACKS,
+  HERO_PORTRAIT,
 } from "./data";
 import RobotPortrait from "./RobotPortrait";
 import Hero3D from "./Hero3D";
@@ -1507,6 +1508,12 @@ export default function App() {
                     <Ico n="Telegram" size={16} />
                   </a>
                 </div>
+              </div>
+              <div className="hero-portrait">
+                <img
+                  src={HERO_PORTRAIT}
+                  alt="Portrait of Oun Punlork"
+                />
               </div>
             </div>
           </section>

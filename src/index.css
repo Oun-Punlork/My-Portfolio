@@ -433,6 +433,60 @@ section {
   flex-direction: column;
   pointer-events: auto;
 }
+.hero-portrait {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  min-width: 0;
+  height: clamp(420px, 78vh, 700px);
+  position: relative;
+  isolation: isolate;
+}
+.hero-portrait::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  top: 47%;
+  left: 50%;
+  width: min(94%, 460px);
+  aspect-ratio: 1;
+  border: 1px solid var(--ln-glow);
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    var(--bg-glow1) 0%,
+    var(--bg-glow3) 48%,
+    transparent 72%
+  );
+  box-shadow: inset 0 0 70px var(--bg-glow4);
+  opacity: 0.65;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+.hero-portrait::after {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  bottom: 2px;
+  left: 50%;
+  width: 68%;
+  height: 22px;
+  border-radius: 50%;
+  background: radial-gradient(ellipse, var(--a-glow), transparent 72%);
+  filter: blur(8px);
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+.hero-portrait img {
+  display: block;
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center bottom;
+  filter: drop-shadow(0 16px 28px rgba(0, 0, 0, 0.18));
+}
 @keyframes pulseDot {
   0%, 100% { opacity: 1; transform: scale(1); }
   50% { opacity: 0.4; transform: scale(0.85); }
@@ -1785,6 +1839,9 @@ footer a:hover {
   }
   .hero-content {
     align-items: center;
+  }
+  .hero-portrait {
+    height: clamp(320px, 52vh, 480px);
   }
   .hero-desc {
     margin-left: auto;

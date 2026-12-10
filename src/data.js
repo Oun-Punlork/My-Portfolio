@@ -1,4 +1,5 @@
 export const PHOTO = import.meta.env.BASE_URL + 'photo.jpg'
+export const HERO_PORTRAIT = import.meta.env.BASE_URL + 'layer-0.png'
 
 export const BIO = {
   name: 'OUN PUNLORK',

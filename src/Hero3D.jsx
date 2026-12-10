@@ -266,7 +266,7 @@ export default function Hero3D() {
     scene.add(particleData.points)
 
     // Responsive camera and position sizing across full screen
-    let baseRobotX = 2.2
+    let baseRobotX = 4.2
     let baseRobotY = 0.1
     let baseRobotScale = 0.76
 
@@ -279,17 +279,17 @@ export default function Hero3D() {
 
       const isDesktop = w >= 900
       if (isDesktop) {
-        // Desktop: Position smaller robot neatly in right half
-        baseRobotX = Math.min(2.4, Math.max(1.6, camera.aspect * 1.3))
-        baseRobotY = 0.1
-        baseRobotScale = 0.76
+        // Place the small robot just left of the portrait's head.
+        baseRobotX = 1.15
+        baseRobotY = 1.25
+        baseRobotScale = 0.22
         camera.position.set(0, 0, 8.2)
         camera.lookAt(0, 0, 0)
       } else {
-        // Mobile/Tablet: Center smaller robot below hero text
-        baseRobotX = 0
-        baseRobotY = -0.95
-        baseRobotScale = Math.min(0.68, Math.max(0.48, (w / 480) * 0.62))
+        // Keep it beside the portrait when the hero stacks on mobile.
+        baseRobotX = -0.15
+        baseRobotY = -1.15
+        baseRobotScale = 0.17
         camera.position.set(0, 0, 8.8)
         camera.lookAt(0, -0.3, 0)
       }
