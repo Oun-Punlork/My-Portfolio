@@ -4,7 +4,6 @@ import {
   PJ,
   BIO,
   STATS,
-  CERTIFICATES,
   ACHIEVEMENTS,
   EDUCATION,
   TRACKS,
@@ -821,7 +820,6 @@ function Portfolio() {
 
   const tabs = [
     ["p", "</> Featured Projects"],
-    ["c", "Certificates (Verified)"],
     ["a", "Achievements & Milestones"],
     ["s", "Tech Stack Matrix"],
   ];
@@ -860,14 +858,14 @@ function Portfolio() {
         <div className="section-head">
           <div className="section-sub">
             <span className="live-dot" />
-            <span>CURATED WORKS &amp; CREDENTIALS</span>
+            <span>CURATED WORKS &amp; MILESTONES</span>
           </div>
           <h2>
             Crafted with <span className="g">Precision</span>
           </h2>
           <p className="mu" style={{ maxWidth: 560, margin: "8px auto 0" }}>
-            Explore full-stack web applications, verified certifications,
-            algorithm milestones, and technical competencies.
+            Explore full-stack web applications, algorithm milestones, and
+            technical competencies.
           </p>
         </div>
 
@@ -936,41 +934,6 @@ function Portfolio() {
                       <Ico n="GitHub" size={16} />
                     </a>
                   )}
-                </div>
-              </TiltCard>
-            ))}
-          </div>
-        )}
-
-        {/* Certificates Tab */}
-        {tab === "c" && (
-          <div className="gr-certs">
-            {CERTIFICATES.map((cert) => (
-              <TiltCard className="cd cert-card" key={cert.id} maxTilt={7}>
-                <div className="cert-header">
-                  <div
-                    className="cert-icon-badge"
-                    style={{ borderColor: cert.color }}>
-                    📜
-                  </div>
-                  <div>
-                    <span className="cert-issuer">{cert.issuer}</span>
-                    <h3 className="cert-title">{cert.title}</h3>
-                  </div>
-                </div>
-
-                <div className="cert-meta">
-                  <span className="cert-status">✓ {cert.status}</span>
-                  <span className="cert-code">{cert.code}</span>
-                  <span className="cert-year">{cert.year}</span>
-                </div>
-
-                <div className="cert-skills">
-                  {cert.skills.map((s) => (
-                    <span key={s} className="cert-skill-pill">
-                      {s}
-                    </span>
-                  ))}
                 </div>
               </TiltCard>
             ))}

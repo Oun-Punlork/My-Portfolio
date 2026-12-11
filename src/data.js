@@ -18,8 +18,8 @@ export const BIO = {
 
 export const STATS = [
   { val: 10, label: 'Projects Built', sub: 'Full-stack, APIs & 3D apps' },
-  { val: 0, label: 'Certifications', sub: 'AWS, Meta & DeepLearning' },
   { val: 20, label: 'LeetCode Solved', sub: 'Data structures & algorithms' },
+  { val: 100, label: 'GitHub Stars', sub: 'Open-source contributions & libraries' },
   { val: 99, label: 'Quality Score', sub: 'Clean code & Lighthouse benchmarks', suffix: '%' }
 ]
 
@@ -130,79 +130,28 @@ export const PJ = [
 ];
 
 
-export const CERTIFICATES = [
-  {
-    id: 'meta-frontend',
-    title: 'Meta Front-End Developer Professional Certificate',
-    issuer: 'Meta & Coursera',
-    year: '2025',
-    status: 'Verified Credential',
-    code: 'ID: META-FE-984218',
-    color: '#0668E1',
-    skills: ['React.js', 'Advanced JavaScript', 'UI/UX Principles', 'Web Accessibility', 'Version Control']
-  },
-  {
-    id: 'aws-cloud',
-    title: 'AWS Certified Cloud Practitioner (CLF-C02)',
-    issuer: 'Amazon Web Services (AWS)',
-    year: '2025',
-    status: 'Certified',
-    code: 'ID: AWS-CCP-719324',
-    color: '#FF9900',
-    skills: ['Cloud Computing', 'AWS Lambda & EC2', 'S3 & RDS', 'IAM Security & Billing']
-  },
-  {
-    id: 'deeplearning-ai',
-    title: 'Prompt Engineering & Generative AI for Developers',
-    issuer: 'DeepLearning.AI & OpenAI',
-    year: '2024',
-    status: 'Specialization Honors',
-    code: 'ID: DL-GENAI-40912',
-    color: '#10B981',
-    skills: ['LLM Orchestration', 'LangChain', 'RAG Architectures', 'Vector Search & Embeddings']
-  },
-  {
-    id: 'harvard-cs50',
-    title: 'CS50: Introduction to Computer Science',
-    issuer: 'Harvard University',
-    year: '2024',
-    status: 'Distinction Certificate',
-    code: 'ID: CS50X-2024-OUN',
-    color: '#A51C30',
-    skills: ['Algorithms & Data Structures', 'C & Memory Management', 'Python & Flask', 'SQL Databases']
-  }
-]
-
 export const ACHIEVEMENTS = [
   {
-    icon: '🏆',
-    title: 'National Youth Tech Hackathon Finalist',
-    rank: 'Top 5% Nationwide Selection',
-    year: '2025',
-    desc: 'Engineered an AI-assisted civic community reporting platform in a 36-hour sprint. Evaluated by tech leaders for algorithmic resilience, UI polish, and practical societal utility.'
+    title: 'Full-Stack Web Development',
+    rank: 'Frontend & Backend Development',
+    desc: 'Learned to build full-stack web applications using HTML, CSS, JavaScript, React, Node.js, and Express.js, including REST API development and frontend-backend integration.'
   },
   {
-    icon: '⚡',
-    title: '500+ Algorithmic Challenges Solved',
-    rank: 'LeetCode & HackerRank Top Percentile',
-    year: '2024 - 2025',
-    desc: 'Consistently practiced data structures and algorithms, mastering graph traversals, dynamic programming, tree manipulation, and asymptotic space/time complexity optimization.'
+    title: 'Database Design & Management',
+    rank: 'PostgreSQL, MySQL & Prisma ORM',
+    desc: 'Gained practical experience designing relational databases, creating data models, managing relationships, and implementing CRUD operations using PostgreSQL, MySQL, and Prisma ORM.'
   },
   {
-    icon: '🌟',
-    title: 'Open Source Contributor & Tool Creator',
-    rank: '100+ GitHub Stars',
-    year: '2024 - 2026',
-    desc: 'Published open-source React & Three.js UI components, created developer utility libraries, and contributed documentation and bug fixes to prominent community repositories.'
+    title: 'Student Management System',
+    rank: 'Academic Full-Stack Project',
+    desc: 'Developed a Student Management System with authentication, role-based access control, student records, attendance tracking, and dashboard features using React, Node.js, Express.js, Prisma, and Neon PostgreSQL.'
   },
   {
-    icon: '🎓',
-    title: 'Dean’s Honor List for Academic Excellence',
-    rank: 'Computer Science Department',
-    year: '2023 - 2025',
-    desc: 'Awarded academic distinction for maintaining top GPA ranking across Software Engineering, Computer Networks, Database Architecture, and Operating Systems courses.'
+    title: 'Programming & Backend Development',
+    rank: 'Python, PHP, Java & FastAPI',
+    desc: 'Studied multiple programming languages and backend technologies, building practical exercises and projects involving object-oriented programming, database integration, API development, and application logic.'
   }
-]
+];
 
 export const EDUCATION = [
   {
