@@ -384,6 +384,7 @@ section {
   min-height: 100vh;
   display: flex;
   align-items: center;
+  background: linear-gradient(180deg, var(--bg-subtle) 0%, var(--bg) 100%);
 }
 
 /* Section Headings */
@@ -486,6 +487,26 @@ section {
   object-fit: contain;
   object-position: center bottom;
   filter: drop-shadow(0 16px 28px rgba(0, 0, 0, 0.18));
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    #000 0%,
+    #000 88%,
+    rgba(0, 0, 0, 0.99) 91%,
+    rgba(0, 0, 0, 0.95) 94%,
+    rgba(0, 0, 0, 0.83) 97%,
+    rgba(0, 0, 0, 0.56) 99%,
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    to bottom,
+    #000 0%,
+    #000 88%,
+    rgba(0, 0, 0, 0.99) 91%,
+    rgba(0, 0, 0, 0.95) 94%,
+    rgba(0, 0, 0, 0.83) 97%,
+    rgba(0, 0, 0, 0.56) 99%,
+    transparent 100%
+  );
 }
 @keyframes pulseDot {
   0%, 100% { opacity: 1; transform: scale(1); }
