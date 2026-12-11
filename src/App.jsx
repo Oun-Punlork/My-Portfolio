@@ -84,7 +84,7 @@ const ABOUT_SLIDES = [
       "and computer science student who loves bringing web architectures and 3D visual graphics to life.",
     description:
       "With React, Three.js, Node.js, and modern cloud stacks, I focus on building systems that are intuitive, performant, accessible, and delightful to interact with.",
-    image: "/photo.jpg",
+    image: `${import.meta.env.BASE_URL}photo.jpg`,
     alt: "Oun Punlork",
     pillars: [
       ["lightning-charge", "Fast & Optimized", "Sub-second response times and 60 FPS rendering."],
@@ -101,7 +101,7 @@ const ABOUT_SLIDES = [
       "and opens my mind to different cultures, people, places, and ways of seeing the world.",
     description:
       "Exploring new destinations gives me a fresh perspective and inspires the experiences I create through design and technology.",
-    image: "/travel.JPG",
+    image: `${import.meta.env.BASE_URL}travel.JPG`,
     alt: "Travel and exploration hobby",
     pillars: [
       ["compass", "Exploring Places", "Discovering new cities, landscapes, and cultures."],
@@ -118,7 +118,7 @@ const ABOUT_SLIDES = [
       "—it is also a hobby where I turn ideas into useful, creative, and interactive products.",
     description:
       "I enjoy experimenting with React, 3D graphics, AI tools, and small side projects that help me learn new technologies and sharpen my problem-solving skills.",
-    image: "/coding.png",
+    image: `${import.meta.env.BASE_URL}coding.png`,
     alt: "Coding and side project hobby",
     pillars: [
       ["laptop", "Building Projects", "Turning experiments and ideas into working applications."],

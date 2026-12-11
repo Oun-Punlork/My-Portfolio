@@ -424,7 +424,7 @@ section {
   gap: 32px;
   align-items: center;
   padding-top: 80px;
-  padding-bottom: 40px;
+  padding-bottom: 0;
   position: relative;
   z-index: 2;
   pointer-events: none;
@@ -438,6 +438,7 @@ section {
   display: flex;
   justify-content: center;
   align-items: flex-end;
+  align-self: end;
   min-width: 0;
   height: clamp(420px, 78vh, 700px);
   position: relative;
@@ -487,26 +488,6 @@ section {
   object-fit: contain;
   object-position: center bottom;
   filter: drop-shadow(0 16px 28px rgba(0, 0, 0, 0.18));
-  -webkit-mask-image: linear-gradient(
-    to bottom,
-    #000 0%,
-    #000 88%,
-    rgba(0, 0, 0, 0.99) 91%,
-    rgba(0, 0, 0, 0.95) 94%,
-    rgba(0, 0, 0, 0.83) 97%,
-    rgba(0, 0, 0, 0.56) 99%,
-    transparent 100%
-  );
-  mask-image: linear-gradient(
-    to bottom,
-    #000 0%,
-    #000 88%,
-    rgba(0, 0, 0, 0.99) 91%,
-    rgba(0, 0, 0, 0.95) 94%,
-    rgba(0, 0, 0, 0.83) 97%,
-    rgba(0, 0, 0, 0.56) 99%,
-    transparent 100%
-  );
 }
 @keyframes pulseDot {
   0%, 100% { opacity: 1; transform: scale(1); }
